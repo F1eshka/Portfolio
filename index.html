@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Malika | Экспресс-разработка сайтов</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+
+<body>
+
+    <!-- ШАПКА -->
+    <header class="header">
+        <div class="logo">Flesherovska.</div>
+    
+        <button class="burger-btn" id="burgerBtn">
+            <span></span><span></span><span></span>
+        </button>
+    
+        <div class="header-menu" id="headerMenu">
+            <nav class="nav">
+                <a href="#portfolio">Роботи</a>
+                <a href="#solution">Рішення</a>
+                <a href="#faq">Питання</a>
+            </nav>
+            <a href="#contacts" class="btn btn-sm">Обговорити проєкт</a>
+        </div>
+    </header>
+    
+    <main class="container">
+    
+        <!-- ПЕРШИЙ ЕКРАН (HERO) -->
+        <section class="hero reveal">
+            <div class="hero-content">
+                <div class="badge">⚡️ Запуск від ідеї до продажів</div>
+                <h1>Стильний сайт для вашого бізнесу за 3 дні</h1>
+                <p class="hero-text">
+                    Проєктую та запускаю сучасні сайти без затягнутих дедлайнів та нескінченних правок. Тільки чистий дизайн та
+                    висока конверсія.
+                </p>
+                <div class="hero-actions">
+                    <a href="#contacts" class="btn btn-accent">Розрахувати вартість сайту →</a>
+                    <span class="price-tag">Від $150</span>
+                </div>
+            </div>
+        
+            <!-- БЛОК З ФОТОГРАФІЄЮ -->
+            <div class="hero-photo-wrapper">
+                <div class="photo-placeholder">
+                    <img src="https://res.cloudinary.com/dqdwm9qtg/image/upload/v1782471396/photo_3_2025-12-01_14-36-35_b7iqoo.jpg"
+                        alt="Malika Flesherovska" class="hero-image">
+                    <div class="photo-badge">Маліка Флешеровська</div>
+                </div>
+            </div>
+        </section>
+
+    <!-- МЕТРИКИ З АНІМАЦІЄЮ -->
+    <section class="metrics-grid reveal">
+        <div class="bento-card bento-metric bg-accent">
+            <h2><span class="counter" data-target="3">0</span> дні</h2>
+            <p>від заповнення брифа до запуску на вашому домені</p>
+        </div>
+        <div class="bento-card bento-metric">
+            <h2><span class="counter" data-target="100">0</span>%</h2>
+            <p>ідеальна адаптація під будь-які смартфони та планшети</p>
+        </div>
+        <div class="bento-card bento-metric">
+            <h2><span class="counter" data-target="0">100</span> води</h2>
+            <p>платите лише за те, що реально приносить клієнтів</p>
+        </div>
+        <div class="bento-card bento-metric">
+            <h2><span class="counter" data-target="5">0</span>x</h2>
+            <p>швидше та вигідніше, ніж у класичних веб-студіях</p>
+        </div>
+    </section>
+
+        <!-- БЛОК БОЛЕЙ (Знайомо?) -->
+        <section id="pain-points" class="pain-section">
+            <div class="section-title reveal">
+                <div class="badge-text">Знайомо?</div>
+                <h2>Сайт є. Дзвінків немає.</h2>
+            </div>
+        
+            <div class="pain-grid">
+                <!-- Картка 1 -->
+                <div class="bento-card pain-card reveal-step">
+                    <div class="pain-number">// 01</div>
+                    <div class="pain-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M18 6L6 18M6 6l12 12"></path>
+                        </svg>
+                    </div>
+                    <h3>Сайт є, але клієнти не дзвонять і не пишуть</h3>
+                </div>
+        
+                <!-- Картка 2 -->
+                <div class="bento-card pain-card reveal-step" style="transition-delay: 0.1s;">
+                    <div class="pain-number">// 02</div>
+                    <div class="pain-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M18 6L6 18M6 6l12 12"></path>
+                        </svg>
+                    </div>
+                    <h3>Конкуренти виглядають надійніше в інтернеті</h3>
+                </div>
+        
+                <!-- Картка 3 -->
+                <div class="bento-card pain-card reveal-step" style="transition-delay: 0.2s;">
+                    <div class="pain-number">// 03</div>
+                    <div class="pain-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M18 6L6 18M6 6l12 12"></path>
+                        </svg>
+                    </div>
+                    <h3>Сторінка криво відкривається з телефону</h3>
+                </div>
+        
+                <!-- Картка 4 -->
+                <div class="bento-card pain-card reveal-step" style="transition-delay: 0.3s;">
+                    <div class="pain-number">// 04</div>
+                    <div class="pain-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M18 6L6 18M6 6l12 12"></path>
+                        </svg>
+                    </div>
+                    <h3>Незрозуміло, скільки коштують послуги — клієнт йде туди, де є ціни й приклади робіт</h3>
+                </div>
+            </div>
+        </section>
+
+        <!-- ПОРТФОЛІО -->
+        <section id="portfolio" class="portfolio-section reveal">
+            <div class="section-title">
+                <h2>Свіжі проєкти</h2>
+                <p>Створюю стильно та якісно, навіть якщо це експрес-запуск. Натискайте, щоб побачити наживо.</p>
+            </div>
+            <div class="portfolio-grid">
+        
+                <!-- Проєкт 1: Грумінг -->
+                <a href="https://f1eshka.github.io/Grooming/" target="_blank" class="bento-card project-card project-link">
+                    <div class="project-image-wrapper">
+                        <img src="https://res.cloudinary.com/dqdwm9qtg/image/upload/v1782478344/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA_%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0_2026-06-26_155159_j7aubg.png"
+                            alt="Лендінг для студії грумінгу">
+                    </div>
+                    <div class="project-info">
+                        <div class="project-header">
+                            <span class="project-tag">Студія грумінгу</span>
+                            <span class="visit-link">Дивитися сайт ↗</span>
+                        </div>
+                        <h3>Естетичний лендінг для салону</h3>
+                        <p>Світлий дизайн у стилі Bento, пастельні кольори, інтерактивний слайдер «до/після» та зручна структура
+                            блоків.</p>
+                    </div>
+                </a>
+        
+                <!-- Проєкт 2: Каркасні будинки -->
+                <a href="https://f1eshka.github.io/FrameHouse/" target="_blank" class="bento-card project-card project-link">
+                    <div class="project-image-wrapper">
+                        <img src="https://res.cloudinary.com/dqdwm9qtg/image/upload/v1782471667/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA_%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0_2026-06-26_140038_fsqjkd.png"
+                            alt="Сайт будівництва каркасних будинків">
+                    </div>
+                    <div class="project-info">
+                        <div class="project-header">
+                            <span class="project-tag">Будівництво</span>
+                            <span class="visit-link">Дивитися сайт ↗</span>
+                        </div>
+                        <h3>Каркасні будинки в Карпатах</h3>
+                        <p>Преміальний темний дизайн, зручна адаптація, інтеграція калькулятора вартості та інтерактивний
+                            FAQ-акордеон.</p>
+                    </div>
+                </a>
+        
+            </div>
+        </section>
+        
+        <!-- РІШЕННЯ (Сайт як інструмент продажу) -->
+        <section id="solution" class="solution-section">
+            <div class="section-title reveal">
+                <div class="badge-text">Рішення</div>
+                <h2>Сайт, який працює як інструмент продажу</h2>
+            </div>
+        
+            <div class="features-grid">
+                <!-- Картка 1 -->
+                <div class="bento-card feature-card reveal-step">
+                    <div class="feature-dot"></div>
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                        </svg>
+                    </div>
+                    <h3>Довіра</h3>
+                    <p>Фото робіт, відгуки, гарантії — все, що знімає сумніви клієнта.</p>
+                </div>
+        
+                <!-- Картка 2 -->
+                <div class="bento-card feature-card reveal-step" style="transition-delay: 0.1s;">
+                    <div class="feature-dot"></div>
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M3 3l7.07 16.97 2.51-7.39 7.39-2.51L3 3z"></path>
+                            <path d="M13 13l6 6"></path>
+                        </svg>
+                    </div>
+                    <h3>Заявка в 1 клік</h3>
+                    <p>Форма та дзвінок завжди на видному місці.</p>
+                </div>
+        
+                <!-- Картка 3 -->
+                <div class="bento-card feature-card reveal-step" style="transition-delay: 0.2s;">
+                    <div class="feature-dot"></div>
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24">
+                            <rect x="4" y="4" width="16" height="12" rx="2" ry="2"></rect>
+                            <rect x="9" y="16" width="6" height="4"></rect>
+                            <path d="M8 20h8"></path>
+                        </svg>
+                    </div>
+                    <h3>Адаптивність</h3>
+                    <p>Однаково добре виглядає з телефону і з комп'ютера.</p>
+                </div>
+        
+                <!-- Картка 4 -->
+                <div class="bento-card feature-card reveal-step" style="transition-delay: 0.3s;">
+                    <div class="feature-dot"></div>
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+                        </svg>
+                    </div>
+                    <h3>Швидкість</h3>
+                    <p>Сайт відкривається миттєво — ніхто не чекає.</p>
+                </div>
+        
+                <!-- Картка 5 -->
+                <div class="bento-card feature-card reveal-step" style="transition-delay: 0.4s;">
+                    <div class="feature-dot"></div>
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                    </div>
+                    <h3>Карта і локація</h3>
+                    <p>Google Maps та контакти — клієнту легко вас знайти.</p>
+                </div>
+        
+                <!-- Картка 6 -->
+                <div class="bento-card feature-card reveal-step" style="transition-delay: 0.5s;">
+                    <div class="feature-dot"></div>
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        </svg>
+                    </div>
+                    <h3>SEO під локацію</h3>
+                    <p>Налаштування під запити типу «послуга + місто».</p>
+                </div>
+            </div>
+        </section>
+
+<section id="faq" class="faq-section reveal">
+    <div class="faq-layout">
+
+        <div class="faq-left">
+            <div class="badge-text">FAQ</div>
+            <h2>Часті питання</h2>
+            <p class="faq-subtitle">Відповідаю на те, що найчастіше хвилює клієнтів перед початком роботи.</p>
+        </div>
+
+        <div class="faq-right">
+
+            <div class="bento-card accordion-item">
+                <div class="accordion-header">
+                    <h4>Сайт належатиме мені?</h4>
+                    <div class="accordion-icon">+</div>
+                </div>
+                <div class="accordion-content">
+                    <p>Так, на 100%. Ми реєструємо домен та хостинг на ваші дані. Жодних прив'язок та абонентських плат
+                        мені як розробнику.</p>
+                </div>
+            </div>
+
+            <div class="bento-card accordion-item">
+                <div class="accordion-header">
+                    <h4>А якщо у мене немає фотографій та текстів?</h4>
+                    <div class="accordion-icon">+</div>
+                </div>
+                <div class="accordion-content">
+                    <p>Не проблема. Я допоможу скласти тексти за допомогою ШІ, спираючись на ваш бізнес, а фотографії
+                        підберу на преміальних стоках.</p>
+                </div>
+            </div>
+
+            <div class="bento-card accordion-item">
+                <div class="accordion-header">
+                    <h4>Як відбувається оплата?</h4>
+                    <div class="accordion-icon">+</div>
+                </div>
+                <div class="accordion-content">
+                    <p>Ми працюємо за передоплатою 50% перед початком роботи. Залишок ви оплачуєте лише після повного
+                        затвердження готового сайту та перенесення його на ваш домен.</p>
+                </div>
+            </div>
+
+            <div class="bento-card accordion-item">
+                <div class="accordion-header">
+                    <h4>Чи зможу я сам вносити зміни на сайт потім?</h4>
+                    <div class="accordion-icon">+</div>
+                </div>
+                <div class="accordion-content">
+                    <p>Звісно. Я збираю сайти на зручних платформах з інтуїтивно зрозумілою адмін-панеллю. Ви зможете
+                        легко змінити текст, ціну або фотографію самостійно.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <!-- ФУТЕР (КОНТАКТИ ТА ФОРМА ЗАМОВЛЕННЯ) -->
+    <footer id="contacts" class="contact-section reveal">
+        <div class="bento-card contact-card">
+            <div class="contact-layout">
+    
+                <!-- Ліва частина -->
+                <div class="contact-left">
+                    <div class="badge-text">Замовлення</div>
+                    <h2>Готові отримувати більше заявок?</h2>
+                    <p class="contact-desc">Залиште контакти — я зв'яжусь і розрахую точну вартість сайту для вашого
+                        бізнесу.</p>
+                </div>
+    
+                <!-- Права частина (Форма) -->
+                <div class="contact-right">
+                    <form id="tg-form" class="contact-form">
+                        <div class="form-group">
+                            <label>ІМ'Я</label>
+                            <input type="text" id="userName" placeholder="Як до вас звертатись" required>
+                        </div>
+                    
+                        <div class="form-group">
+                            <label>ТЕЛЕФОН АБО TELEGRAM</label>
+                            <input type="text" id="userContact" placeholder="+380 ... або @username" required>
+                        </div>
+                    
+                        <div class="form-group">
+                            <label>ВАША НІША</label>
+                            <input type="text" id="userNiche" placeholder="Напр. стоматологія, будівництво, інше" required>
+                        </div>
+                    
+                        <button type="submit" id="submitBtn" class="btn btn-accent form-submit">Отримати розрахунок →</button>
+                    
+                        <p class="form-note">Відповідаю протягом дня. Без спаму.</p>
+                    
+                        <a href="https://t.me/Flesherovska" target="_blank" class="tg-direct-link">
+                            <svg viewBox="0 0 24 24">
+                                <path
+                                    d="M21.93 3.14L2.06 10.82c-1.33.51-1.31 1.28-.24 1.6l5.13 1.6 1.7 5.4c.24.73.12 1.05.74 1.05.48 0 .69-.22.95-.48l2.28-2.22 4.74 3.5c.87.48 1.5.24 1.72-.82l3.12-14.7c.34-1.34-.51-1.95-1.57-1.5zM6.94 13.04l9.96-6.3c.48-.3.9-.14.56.17l-8.38 7.56-.37 3.86-1.77-5.29z">
+                                </path>
+                            </svg>
+                            Або напишіть напряму в Telegram
+                        </a>
+                    </form>
+                </div>
+    
+            </div>
+        </div>
+    
+        <div class="footer-bottom">
+            <p>© 2026 Flesherovska. Всі права захищені. Зроблено швидко та стильно.</p>
+        </div>
+    </footer>
+
+    </main>
+
+<div id="toast" class="toast">
+    <div class="toast-icon">✅</div>
+    <div class="toast-content">
+        <h4>Заявку відправлено!</h4>
+        <p>Я зв'яжуся з вами найближчим часом.</p>
+    </div>
+    <button id="closeToast" class="toast-close">×</button>
+</div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
